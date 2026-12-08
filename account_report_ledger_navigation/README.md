@@ -1,6 +1,6 @@
 # Account report ledger navigation
 
-[![License: AGPL-3](https://img.shields.io/badge/license-AGPL--3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.html)
+[![License: OPL-1](https://img.shields.io/badge/license-OPL--1-blue.svg)](https://www.odoo.com/documentation/19.0/legal/licenses.html#odoo-apps)
 
 Technical name: `account_report_ledger_navigation`
 
@@ -69,4 +69,4 @@ This module is maintained by Nuxly.
 ## License
 
 This module is licensed under the
-[GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html).
+[Odoo Proprietary License v1.0](https://www.odoo.com/documentation/19.0/legal/licenses.html#odoo-apps) (OPL-1).

@@ -1,5 +1,5 @@
 # Copyright 2026 Nuxly
-# License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
+# License OPL-1 (https://www.odoo.com/documentation/19.0/legal/licenses.html#odoo-apps).
 
 {
     "name": "Account report ledger navigation",
@@ -8,7 +8,7 @@
     "category": "Accounting",
     "website": "https://github.com/nuxly/nuxly-odoo-addons",
     "author": "Nuxly",
-    "license": "AGPL-3",
+    "license": "OPL-1",
     "depends": ["web", "account", "account_reports"],
     "assets": {
         "web.assets_backend": [
