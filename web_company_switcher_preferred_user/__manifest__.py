@@ -8,6 +8,7 @@
     "website": "https://github.com/nuxly/nuxly-odoo-addons",
     "author": "Nuxly",
     "license": "LGPL-3",
+    "images": ["static/description/banner.png"],
     "depends": ["web"],
     "data": [
         "views/res_company_views.xml",

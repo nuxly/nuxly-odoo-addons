@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account closing multi company</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+  <style>
+    .hero-title {
+      font-family: Montserrat, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      color: #8aaebb;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #74788D;
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-weight: 500;
+    }
+
+    .feature-row {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      background: #f9f9f9;
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      margin-right: 15px;
+      border-radius: 50%;
+      background: #8aaebb;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .feature-text {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .section-title {
+      color: #3b3b3b;
+    }
+
+    .screenshot-card {
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .screenshot-card img {
+      max-width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .screenshot-caption {
+      margin-top: 8px;
+      color: #74788D;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container text-center my-5">
+    <img src="banner.png" alt="Account closing multi company" class="img-fluid mb-4" style="max-width: 100%;"/>
+    <h1 class="hero-title">Account closing multi company</h1>
+    <p class="subtitle mb-4">Lock dates, all companies at once</p>
+    <p style="font-size:16px; color:#555; max-width:700px; margin:0 auto;">
+      Review the lock dates of every company in one list, and update them for several
+      companies at once with Odoo's own "Lock journal entries" wizard.
+    </p>
+  </div>
+
+  <div class="container">
+    <h2 class="text-center mb-4 section-title">Key features</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-list"></i></div>
+          <span class="feature-text">One list with the sales, purchase, tax and global lock dates of every company</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-building-o"></i></div>
+          <span class="feature-text">Select several companies and lock them in a single wizard</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-step-forward"></i></div>
+          <span class="feature-text">"Increment period" button next to each date: moves it to its next month-end, previewed until you apply</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-shield"></i></div>
+          <span class="feature-text">Safe by design: a date that differs between the selected companies is never forced to one value</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-unlock-alt"></i></div>
+          <span class="feature-text">Keeps Odoo's lock exceptions: moving a date backward grants a temporary exception instead</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-plug"></i></div>
+          <span class="feature-text">Built on the native wizard: same form, same warnings on draft entries</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Setup steps</h2>
+    <ol class="list-group list-group-numbered">
+      <li class="list-group-item">Install the module: <code style="color: #be1727;">account_closing_multi_company</code> (requires Odoo Enterprise Accounting)</li>
+      <li class="list-group-item">Nothing else to configure</li>
+    </ol>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">How to use</h2>
+    <ol style="font-size: 16px; color: #555; max-width: 800px; margin: 0 auto;">
+      <li>Open <strong>Accounting &gt; Accounting &gt; Closing &gt; Period closing</strong> to see the lock dates of every company</li>
+      <li>Select one or more companies and click <strong>Close</strong> (or the button on a row)</li>
+      <li>Click <strong>Increment period</strong> next to a date, or edit it by hand</li>
+      <li>Click <strong>Apply</strong>: the dates are updated for every selected company</li>
+    </ol>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Why this module?</h2>
+    <div class="alert alert-info" style="font-size: 16px;">
+      <p class="mb-0">
+        Odoo's lock wizard only works on the current company. With many companies, closing a
+        month means switching company and repeating the same steps again and again. This module
+        shows every lock date in one place and applies the closing to all the selected companies
+        at once, without bypassing Odoo's own safeguards.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Known limitations</h2>
+    <ul class="list-group">
+      <li class="list-group-item">Requires Odoo Enterprise (depends on Accounting, <code>account_accountant</code>)</li>
+      <li class="list-group-item">The irreversible hard lock is not available in this wizard</li>
+      <li class="list-group-item">With several companies, only the dates they all share can be edited; if none are shared, close the companies one at a time</li>
+    </ul>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Screenshots</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-10">
+        <div class="screenshot-card">
+          <img src="lock_dates_wizard.png" alt="Lock journal entries wizard for two companies">
+          <div class="screenshot-caption">The lock wizard applied to two companies at once, with an "Increment period" button next to each date</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Support &amp; contact</h2>
+    <div class="text-center">
+      <a href="mailto:bonjour@nuxly.com" class="btn btn-lg" style="background-color:#be1727; color:white; border:none; border-radius:6px; padding: 10px 10px 15px;">
+        <i class="fa fa-envelope" style="margin-right: 2px;"></i>
+        Contact support
+      </a>
+    </div>
+  </div>
+
+  <div class="container text-center my-5">
+    <p class="text-muted">
+      This module is maintained by <strong>Nuxly</strong>. Visit
+      <a href="https://nuxly.com" target="_blank" style="color: #be1727; text-decoration: underline;">nuxly.com</a>
+    </p>
+  </div>
+
+</body>
+</html>

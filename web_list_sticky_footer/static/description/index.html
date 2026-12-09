@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account list sticky footer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+  <style>
+    .hero-title {
+      font-family: Montserrat, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      color: #8aaebb;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #74788D;
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-weight: 500;
+    }
+
+    .feature-row {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      background: #f9f9f9;
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      margin-right: 15px;
+      border-radius: 50%;
+      background: #8aaebb;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .feature-text {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .section-title {
+      color: #3b3b3b;
+    }
+
+    .screenshot-card {
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .screenshot-card img {
+      max-width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .screenshot-caption {
+      margin-top: 8px;
+      color: #74788D;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container text-center my-5">
+    <img src="banner.png" alt="Account list sticky footer" class="img-fluid mb-4" style="max-width: 100%;"/>
+    <h1 class="hero-title">Account list sticky footer</h1>
+    <p class="subtitle mb-4">Keep the totals in sight on journal items</p>
+    <p style="font-size:16px; color:#555; max-width:700px; margin:0 auto;">
+      On journal item lists, the footer with the debit, credit and balance totals
+      stays pinned at the bottom of the screen while you scroll.
+    </p>
+  </div>
+
+  <div class="container">
+    <h2 class="text-center mb-4 section-title">Key features</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-thumb-tack"></i></div>
+          <span class="feature-text">Totals footer pinned at the bottom of the list while scrolling</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-filter"></i></div>
+          <span class="feature-text">Only on journal item lists: every other list keeps Odoo's standard behaviour</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-adjust"></i></div>
+          <span class="feature-text">Uses the list header colours, so it matches the current theme</span>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="feature-row">
+          <div class="feature-icon"><i class="fa fa-plug"></i></div>
+          <span class="feature-text">Lightweight: no configuration, Community and Enterprise</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Setup steps</h2>
+    <ol class="list-group list-group-numbered">
+      <li class="list-group-item">Install the module: <code style="color: #be1727;">web_list_sticky_footer</code></li>
+      <li class="list-group-item">Nothing else to configure</li>
+    </ol>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">How to use</h2>
+    <p class="text-center" style="font-size: 16px; color: #555;">
+      Open a journal item list (for example Accounting &gt; Accounting &gt; Journal items)
+      and scroll down: the totals stay visible at the bottom of the screen.
+    </p>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Why this module?</h2>
+    <div class="alert alert-info" style="font-size: 16px;">
+      <p class="mb-0">
+        On long journal item lists, the totals are only shown after the last line, so
+        accountants keep scrolling back and forth to check them. With the footer pinned,
+        the totals of the displayed or selected lines are always in sight.
+      </p>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Known limitations</h2>
+    <ul class="list-group">
+      <li class="list-group-item">Only journal item lists (account.move.line) are affected</li>
+    </ul>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Screenshots</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="screenshot-card">
+          <img src="sticky_footer.png" alt="Journal item list with the totals pinned at the bottom">
+          <div class="screenshot-caption">The totals stay at the bottom of the screen while scrolling the journal items</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Support &amp; contact</h2>
+    <div class="text-center">
+      <a href="mailto:bonjour@nuxly.com" class="btn btn-lg" style="background-color:#be1727; color:white; border:none; border-radius:6px; padding: 10px 10px 15px;">
+        <i class="fa fa-envelope" style="margin-right: 2px;"></i>
+        Contact support
+      </a>
+    </div>
+  </div>
+
+  <div class="container text-center my-5">
+    <p class="text-muted">
+      This module is maintained by <strong>Nuxly</strong>. Visit
+      <a href="https://nuxly.com" target="_blank" style="color: #be1727; text-decoration: underline;">nuxly.com</a>
+    </p>
+  </div>
+
+</body>
+</html>

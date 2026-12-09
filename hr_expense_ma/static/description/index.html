@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HR Expense Mileage</title>
+  <title>HR expense mileage</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
   <style>
@@ -89,7 +89,8 @@
 <body>
 
   <div class="container text-center my-5">
-    <h1 class="hero-title">HR Expense Mileage</h1>
+    <img src="banner.png" alt="HR expense mileage" class="img-fluid mb-4" style="max-width: 100%;"/>
+    <h1 class="hero-title">HR expense mileage</h1>
     <p class="subtitle mb-4">Official mileage allowance for Odoo employee expenses</p>
     <p style="font-size:16px; color:#555; max-width:700px; margin:0 auto;">
       Let employees declare business trips made with their personal vehicle, and let Odoo
@@ -98,7 +99,7 @@
   </div>
 
   <div class="container">
-    <h2 class="text-center mb-4 section-title">Key Features</h2>
+    <h2 class="text-center mb-4 section-title">Key features</h2>
     <div class="row">
       <div class="col-md-6">
         <div class="feature-row">
@@ -152,19 +153,46 @@
   </div>
 
   <div class="container mt-5">
-    <h2 class="text-center mb-4 section-title">Setup Steps</h2>
+    <h2 class="text-center mb-4 section-title">Setup steps</h2>
     <ol class="list-group list-group-numbered">
       <li class="list-group-item">Install the module: <code style="color: #be1727;">hr_expense_ma</code></li>
       <li class="list-group-item">Configure the Google Places API key in the general settings (required for address autocomplete and distance calculation)</li>
       <li class="list-group-item">Mark the vehicles used by employees as <strong>Personal vehicle</strong> in Fleet, and assign a driver</li>
       <li class="list-group-item">Enable <strong>Mileage allowance</strong> on the expense product used for mileage claims</li>
-      <li class="list-group-item">Configure at least one <strong>mileage allowance scale</strong> under Expenses &gt; Configuration</li>
-      <li class="list-group-item">Employees create an expense with the mileage product, then click <strong>Enter Mileage Trip</strong> to fill in the trip and get the distance and amount computed automatically</li>
+      <li class="list-group-item">Configure at least one <strong>mileage allowance scale</strong> under Expenses &gt; Configuration &gt; Mileage allowance scale</li>
     </ol>
   </div>
 
   <div class="container mt-5">
-    <h2 class="text-center mb-4 section-title">Why this Module?</h2>
+    <h2 class="text-center mb-4 section-title">How to use</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <h4 class="section-title">Declare a trip</h4>
+        <ol style="font-size: 16px; color: #555;">
+          <li>Create an expense with the mileage product</li>
+          <li>Click <strong>Enter Mileage Trip</strong></li>
+          <li>Pick the personal vehicle, then the departure and arrival: home, work or any other address</li>
+          <li>Choose one way or round trip, and click <strong>Apply</strong></li>
+        </ol>
+        <p style="font-size: 16px; color: #555;">
+          The distance, the scale line and the amount are filled in on the expense.
+          <strong>Compute distance</strong> shows the distance before applying.
+        </p>
+      </div>
+      <div class="col-md-6">
+        <h4 class="section-title">Follow the yearly mileage</h4>
+        <p style="font-size: 16px; color: #555;">
+          Each employee has a yearly mileage counter, updated when the expense is
+          posted in accounting and reverted if it goes back to draft or is refused. Every change is
+          logged on the employee's chatter, and the next trips use the scale bracket
+          that matches the new yearly total.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Why this module?</h2>
     <div class="alert alert-info" style="font-size: 16px;">
       <p>
         Reimbursing employees who use their personal vehicle for business trips usually means
@@ -187,13 +215,22 @@
   </div>
 
   <div class="container mt-5">
-    <h2 class="text-center mb-4 section-title">Screenshots &amp; Demo</h2>
+    <h2 class="text-center mb-4 section-title">Known limitations</h2>
+    <ul class="list-group">
+      <li class="list-group-item">A Google Maps API key is required for address autocomplete and distance calculation; its usage is billed by Google</li>
+      <li class="list-group-item">No official scale is shipped with the module: scale lines must be entered, and updated when the official scale changes</li>
+      <li class="list-group-item">A trip can only be entered on a draft expense, with a vehicle marked as personal and driven by the employee</li>
+    </ul>
+  </div>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 section-title">Screenshots &amp; demo</h2>
     <div class="alert alert-success mt-3">
-      <strong>🎥 Demo Available:</strong>
+      <strong>🎥 Demo available:</strong>
       Watch the full video demonstration here:
       <a href="https://drive.google.com/file/d/1bVnIC3ukWYGo_WqKTi0ev3Bxtyz29FJq/view?usp=sharing"
          target="_blank" style="color:#be1727; font-weight:bold;">
-        Mileage Expense + Trip Wizard (Video)
+        Mileage expense and trip wizard (video)
       </a>
     </div>
     <div class="row mt-4">
@@ -237,11 +274,11 @@
   </div>
 
   <div class="container mt-5">
-    <h2 class="text-center mb-4 section-title">Support &amp; Contact</h2>
+    <h2 class="text-center mb-4 section-title">Support &amp; contact</h2>
     <div class="text-center">
       <a href="mailto:bonjour@nuxly.com" class="btn btn-lg" style="background-color:#be1727; color:white; border:none; border-radius:6px; padding: 10px 10px 15px;">
         <i class="fa fa-envelope" style="margin-right: 2px;"></i>
-        Contact Support
+        Contact support
       </a>
     </div>
   </div>

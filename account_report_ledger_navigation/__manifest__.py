@@ -9,6 +9,7 @@
     "website": "https://github.com/nuxly/nuxly-odoo-addons",
     "author": "Nuxly",
     "license": "OPL-1",
+    "images": ["static/description/banner.png"],
     "depends": ["web", "account", "account_reports"],
     "assets": {
         "web.assets_backend": [

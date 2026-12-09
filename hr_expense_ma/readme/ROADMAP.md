@@ -1,5 +1,4 @@
-- Record journeys made with an employee's personal vehicle.
-- Manage vehicle and fiscal-power information.
-- Calculate reimbursements using official French mileage rates.
-- Keep mileage-rate data configurable and reusable.
-- Integrate mileage claims with the standard Odoo expense workflow.
+- A Google Maps API key is required, and its usage is billed by Google.
+- No official scale is shipped: scale lines must be entered and kept up to
+  date.
+- A trip can only be entered on a draft expense.

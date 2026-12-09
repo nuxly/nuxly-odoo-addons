@@ -2,13 +2,14 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
 {
-    "name": "HR Expense Mileage",
+    "name": "HR expense mileage",
     "summary": "Manage mileage claims in employee expenses",
     "version": "19.0.1.7.3",
     "category": "Human Resources/Expenses",
     "website": "https://github.com/nuxly/nuxly-odoo-addons",
     "author": "Nuxly",
     "license": "AGPL-3",
+    "images": ["static/description/banner.png"],
     "depends": ["hr_expense", "fleet", "google_address_autocomplete"],
     "data": [
         "security/ir.model.access.csv",

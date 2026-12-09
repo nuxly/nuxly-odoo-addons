@@ -9,6 +9,7 @@
     "website": "https://github.com/nuxly/nuxly-odoo-addons",
     "author": "Nuxly",
     "license": "OPL-1",
+    "images": ["static/description/banner.png"],
     "depends": ["base", "account", "account_accountant"],
     "data": [
         "security/ir.model.access.csv",

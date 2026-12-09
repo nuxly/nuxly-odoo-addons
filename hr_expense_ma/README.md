@@ -1,4 +1,4 @@
-# HR Expense Mileage
+# HR expense mileage
 
 [![License: AGPL-3](https://img.shields.io/badge/license-AGPL--3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.html)
 
@@ -6,28 +6,42 @@ Technical name: `hr_expense_ma`
 
 ## Description
 
-This Odoo addon provides the foundation for managing mileage claims through
-employee expenses. It is intended to support reusable mileage reimbursement
-workflows without customer-specific business rules.
+Lets employees declare business trips made with their personal vehicle in
+Odoo expenses, and computes the reimbursement from an official mileage
+allowance scale.
 
-The initial version is an empty, installable addon. Functional features will be
-introduced incrementally.
-
-## Configuration
-
-No configuration is required in this initial version.
+- Trip wizard: departure and arrival from home, work or any address, with
+  Google address autocomplete, one way or round trip.
+- Distance computed with the Google Distance Matrix API.
+- Configurable scale by vehicle type (car or motorcycle), fuel type, fiscal
+  power and yearly distance, with the right differential amount when the
+  yearly mileage crosses a bracket.
+- Yearly mileage counter per employee, kept in sync with the expense state
+  and logged on the employee's chatter.
 
 ## Usage
 
-This initial version does not provide any user-facing feature.
+Setup:
 
-## Roadmap
+1. Configure the Google Places API key in the general settings.
+2. In Fleet, mark the employees' vehicles as **Personal vehicle** and set
+   the employee as driver.
+3. Enable **Mileage allowance** on the expense product used for mileage.
+4. Enter the scale in **Expenses > Configuration > Mileage allowance scale**.
 
-- Record journeys made with an employee's personal vehicle.
-- Manage vehicle and fiscal-power information.
-- Calculate reimbursements using official French mileage rates.
-- Keep mileage-rate data configurable and reusable.
-- Integrate mileage claims with the standard Odoo expense workflow.
+Use: create an expense with the mileage product, click **Enter Mileage
+Trip**, fill in the vehicle, departure and arrival, then **Apply**. The
+distance and amount are filled in on the expense.
+
+The employee's yearly counter is updated when the expense is posted in
+accounting, and reverted if it goes back to draft or is refused.
+
+## Known limitations
+
+- A Google Maps API key is required, and its usage is billed by Google.
+- No official scale is shipped: scale lines must be entered and kept up to
+  date.
+- A trip can only be entered on a draft expense.
 
 ## Bug Tracker
 
