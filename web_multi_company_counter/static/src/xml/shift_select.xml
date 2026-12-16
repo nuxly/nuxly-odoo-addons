@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
-    <!-- The native checkbox click handler takes no event parameter, so toggleCompany()
-         has no way to see the shift key. Forward the click event through instead. -->
+    <!-- The native CheckBox only passes its new value to toggleCompany(), never the click
+         event, so the shift key can't be seen there. Handle shift+clicks on the item's root
+         element in the capture phase, i.e. before the browser and the CheckBox toggle it. -->
     <t t-inherit="web.SwitchCompanyItem" t-inherit-mode="extension">
-        <xpath expr="//div[@role='menuitemcheckbox']" position="attributes">
-            <attribute name="t-on-click.stop">(ev) => this.toggleCompany(ev)</attribute>
+        <xpath expr="//span[hasclass('o_switch_company_item')]" position="attributes">
+            <attribute name="t-on-click.capture">(ev) => this.onShiftClickCapture(ev)</attribute>
         </xpath>
     </t>
 </templates>

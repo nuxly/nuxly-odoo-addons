@@ -4,7 +4,7 @@
     "name": "Multi-company selection counter",
     "summary": "Systray badge showing how many companies are currently selected, "
     "plus shift+click range selection in the company switcher",
-    "version": "19.0.1.3.1",
+    "version": "20.0.1.0.0",
     "category": "Extra Tools",
     "author": "Nuxly",
     "license": "LGPL-3",

@@ -6,8 +6,8 @@
         <xpath expr="//button[@data-hotkey='shift+u']" position="inside">
             <span
                 class="badge rounded-pill bg-danger o_multi_company_counter_badge"
-                t-if="user.activeCompanies.length > 1"
-                t-esc="user.activeCompanies.length"
+                t-if="this.user.activeCompanies.length > 1"
+                t-out="this.user.activeCompanies.length"
             />
         </xpath>
     </t>
