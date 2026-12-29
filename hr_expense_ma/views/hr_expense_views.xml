@@ -17,6 +17,16 @@
                     string="Enter Mileage Trip"
                     class="btn-primary"
                     invisible="not is_ik_expense or state != 'draft'"/>
+
+                <field name="ik_origin_address" invisible="1"/>
+                <field name="ik_destination_address" invisible="1"/>
+                <button
+                    name="action_open_ik_map"
+                    type="object"
+                    string="Show trip on Google Maps"
+                    icon="fa-map-marker"
+                    class="btn-link"
+                    invisible="not is_ik_expense or not ik_origin_address or not ik_destination_address"/>
             </xpath>
 
             <xpath expr="//sheet" position="inside">

@@ -295,6 +295,11 @@ msgid "Enter Mileage Trip"
 msgstr "Saisir un trajet kilométrique"
 
 #. module: hr_expense_ma
+#: model_terms:ir.ui.view,arch_db:hr_expense_ma.hr_expense_form_view_inherit_hr_expense_ma
+msgid "Show trip on Google Maps"
+msgstr "Voir le trajet sur Google Maps"
+
+#. module: hr_expense_ma
 #: model:ir.model,name:hr_expense_ma.model_hr_expense
 #: model:ir.model.fields,field_description:hr_expense_ma.field_hr_expense_ma_trip_wizard__expense_id
 msgid "Expense"
