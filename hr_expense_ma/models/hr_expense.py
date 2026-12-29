@@ -1,4 +1,5 @@
 import re
+from urllib.parse import urlencode
 
 from odoo import api, fields, models, _
 from odoo.exceptions import UserError
@@ -101,6 +102,18 @@ class HrExpense(models.Model):
             "target": "new",
             "context": {"default_expense_id": self.id},
         }
+
+    def action_open_ik_map(self):
+        """
+        Open the mileage trip in Google Maps (new tab) so the approver can check the distance without retyping the addresses.
+
+        The addresses normalized by Google during the distance computation are used first (the ones the distance really comes from),
+        then the addresses entered by the employee. Public Google Maps link: no API key and no cost.
+        For a round trip, Google Maps shows the one-way trip while the expense distance stays doubled.
+        """
+        self.ensure_one()
+        params = {"api": 1, "origin": self.ik_google_origin_address or self.ik_origin_address, "destination": self.ik_google_destination_address or self.ik_destination_address, "travelmode": "driving"}
+        return {"type": "ir.actions.act_url", "url": f"https://www.google.com/maps/dir/?{urlencode(params)}", "target": "new"}
 
     def _get_ik_counter_year(self):
         """Return the mileage counter year based on the expense date."""
